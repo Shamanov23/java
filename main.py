@@ -37,14 +37,30 @@
 #         return "Угадал!"
 
 # main.py
+# import datetime
+
+# print("Моя первая программа!")
+
+# # Добавляем вывод текущей даты и времени
+# current_time = datetime.datetime.now()
+# print(f"Текущая дата и время: {current_time}")
+
+# # Форматированный вывод
+# print(f"Сегодня: {current_time.strftime('%d.%m.%Y')}")
+# print(f"Время: {current_time.strftime('%H:%M:%S')}")
+
+
+
+# main.py (экспериментальная версия)
 import datetime
 
-print("Моя первая программа!")
+# Эксперимент: ВСЕ ВЫВОДИТЬ ЗАГЛАВНЫМИ БУКВАМИ
+print("МОЯ ПЕРВАЯ ПРОГРАММА!".upper())
 
-# Добавляем вывод текущей даты и времени
 current_time = datetime.datetime.now()
-print(f"Текущая дата и время: {current_time}")
+print(f"ТЕКУЩАЯ ДАТА И ВРЕМЯ: {current_time}".upper())
 
-# Форматированный вывод
-print(f"Сегодня: {current_time.strftime('%d.%m.%Y')}")
-print(f"Время: {current_time.strftime('%H:%M:%S')}")
+# Дополнительный эксперимент
+print("=" * 50)
+print("ЭКСПЕРИМЕНТАЛЬНАЯ ВЕРСИЯ".center(50))
+print("=" * 50)
